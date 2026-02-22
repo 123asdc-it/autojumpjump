@@ -1,0 +1,7 @@
+path: /Users/admin/开发/Workspace/jump/dataset_auto
+train: images
+val: images
+
+names:
+  0: piece
+  1: target
