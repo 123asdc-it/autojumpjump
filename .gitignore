@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Training outputs
+runs/
+rl_logs/
+debug/
+debug_rl/
+
+# Auto-generated datasets
+dataset_auto/
+
+# Model backups
+*.bak_*
+
+# Screenshots
+screenshot.png

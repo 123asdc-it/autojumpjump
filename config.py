@@ -2,7 +2,7 @@
 
 # 按压时间系数（毫秒/像素）
 # 电脑端分辨率不同需微调，建议从 2.0 开始调
-PRESS_COEFFICIENT = 3.85
+PRESS_COEFFICIENT = 3.75
 
 # 截图保存路径
 SCREENSHOT_PATH = "screenshot.png"
